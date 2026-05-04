@@ -13,8 +13,22 @@ Hybrid Logic: Showing that you can mix AI Reasoning (LLM) with Deterministic Cod
 - **Logic:** Python 3.x with Tool-Calling patterns
 - **Environment:** Dotenv for API security
 
+
+
+Test Fixtures: Using @pytest.fixture shows you know how to manage object setup and teardown efficiently.
+
+Boundary Testing: You didn't just test if it works; you tested "Invalid" inputs (like ordering pizza), showing a "Break-the-Code" mindset.
+
+Validation of AI: Testing an AI Agent is hard. By checking for specific strings like --- Support Draft ---, you demonstrate how to perform Functional Verification on non-deterministic systems.
+
+Separation of Concerns: You tested the "Tools" separately from the "Agent Reasoning." This proves you can isolate bugs—is the AI choosing the wrong path, or is the tool returning the wrong data? 
+
+
+
 ### 📋 How to Run
 1. Clone the repo.
 2. Run `pip install -r requirements.txt`.
 3. Add your `GROQ_API_KEY` to a `.env` file.
 4. Run `python main.py`.
+
+
